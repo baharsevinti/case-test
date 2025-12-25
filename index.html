@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lumina Store - Ürün Kataloğu</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="relative flex min-h-screen w-full flex-col overflow-x-hidden">
+        <!-- Header -->
+        <header class="site-header">
+            <div class="header-content">
+                <div class="logo-section">
+                    <div class="logo-icon">
+                        <span class="material-symbols-outlined">storefront</span>
+                    </div>
+                    <h2 class="logo-text">Lumina</h2>
+                </div>
+                <div class="header-actions">
+                    <button class="cart-button">
+                        <span class="material-symbols-outlined">shopping_cart</span>
+                        <span class="cart-count" id="cartCount">0</span>
+                    </button>
+                    <div class="user-avatar"></div>
+                </div>
+            </div>
+        </header>
+
+        <!-- Main Content -->
+        <main class="main-content">
+            <div class="content-wrapper">
+                <!-- Hero Section -->
+                <div class="hero-section">
+                    <div class="hero-content">
+                        <h1 class="hero-title">New Arrivals</h1>
+                        <p class="hero-description">Discover the latest trends in technology and lifestyle.</p>
+                    </div>
+                    <!-- Filter Chips -->
+                    <div class="filter-chips">
+                        <button class="chip active" data-category="all">All</button>
+                        <button class="chip" data-category="electronics">Electronics</button>
+                        <button class="chip" data-category="wearables">Wearables</button>
+                        <button class="chip" data-category="accessories">Accessories</button>
+                        <button class="chip" data-category="footwear">Footwear</button>
+                        <button class="chip" data-category="photography">Photography</button>
+                    </div>
+                </div>
+
+                <!-- Products Grid -->
+                <div class="products-grid" id="productsContainer">
+                    <!-- Products will be dynamically rendered here -->
+                </div>
+
+                <!-- Load More Button -->
+                <div class="load-more-section">
+                    <button class="load-more-button" id="loadMoreBtn">
+                        <span>Load More Products</span>
+                    </button>
+                </div>
+            </div>
+        </main>
+
+        <!-- Footer -->
+        <footer class="site-footer">
+            <div class="footer-content">
+                <p class="copyright">© 2023 Lumina Store. All rights reserved.</p>
+                <div class="footer-links">
+                    <a href="#" class="footer-link">Privacy Policy</a>
+                    <a href="#" class="footer-link">Terms of Service</a>
+                    <a href="#" class="footer-link">Contact Us</a>
+                </div>
+            </div>
+        </footer>
+
+        <!-- Toast Container -->
+        <div class="toast-container" id="toastContainer"></div>
+    </div>
+
+    <script type="module" src="src/app.js"></script>
+</body>
+</html>
